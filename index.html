@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="app">
+  <h1>Tic Tac Toe</h1>
+
+  <div class="controls">
+    <input type="text" id="player1" placeholder="Player 1 Name">
+    <input type="text" id="player2" placeholder="Player 2 Name">
+    <label for="aiToggle">
+      <input type="checkbox" id="aiToggle" checked>
+      Play vs AI
+    </label>
+    <button id="startBtn">Start Game</button>
+  </div>
+
+  <!-- Scoreboard -->
+  <div class="scoreboard">
+    <p id="scoreX">Player X: 0</p>
+    <p id="scoreO">Player O: 0</p>
+  </div>
+
+  <!-- Current player indicator -->
+  <p id="currentPlayer">Current Turn: Player X</p>
+
+  <!-- Instructions -->
+  <div class="instructions">
+    <p>Click on a cell to place your mark. First to get 3 in a row wins!</p>
+  </div>
+
+  <!-- Game Board -->
+  <div id="gameBoard" class="board" role="grid"></div>
+
+  <!-- Game status -->
+  <p id="status" aria-live="polite"></p>
+  <button id="restartBtn">Restart</button>
+</main>
+
+<footer>
+  <p>© 2026 Brian Cheruiyot | Tic Tac Toe Project</p>
+</footer>
+
+<!-- JS file -->
+<script src="script.js"></script>
+</body>
+</html>
